@@ -27,6 +27,6 @@ permissions:
 
 jobs:
   Process-PSModule:
-    uses: PSModule/Process-PSModule/.github/workflows/workflow.yml@60bdf8a5a4c92c53fcf2a8d23f7d5f5c93e6864e # v5.4.3
+    uses: PSModule/Process-PSModule/.github/workflows/workflow.yml@8b7553757b50e2e265a12bc3b0bab2078c5b3fea # v5.5.9
     secrets:
       APIKEY: ${{ secrets.APIKEY }}
